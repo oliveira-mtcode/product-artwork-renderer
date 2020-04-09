@@ -1,0 +1,11 @@
+address,sq_ft,sale_price,sale_date,construction_type,year_built,bedrooms,bathrooms,pool,garage,outbuildings,fireplace,central_air,hardwood_floors
+"987 Cedar Lane, Anytown, ST 12345",2400,425000,2023-06-15,brick,1998,4,3,Yes,Yes,No,Yes,Yes,Yes
+"147 Birch Street, Anytown, ST 12345",1900,340000,2023-05-20,frame,1992,3,2,No,Yes,No,No,Yes,No
+"258 Spruce Avenue, Anytown, ST 12345",2800,520000,2023-07-10,stucco,2003,4,3,Yes,Yes,Yes,Yes,Yes,Yes
+"369 Willow Way, Anytown, ST 12345",1600,310000,2023-04-05,frame,1985,3,2,No,No,No,No,No,No
+"741 Ash Court, Anytown, ST 12345",2100,395000,2023-08-22,brick,1999,3,3,No,Yes,No,Yes,Yes,Yes
+"852 Poplar Place, Anytown, ST 12345",2600,485000,2023-09-01,stucco,2001,4,3,Yes,Yes,No,Yes,Yes,Yes
+"963 Hickory Hill, Anytown, ST 12345",1750,325000,2023-03-18,frame,1991,3,2,No,Yes,No,No,Yes,No
+"159 Sycamore Street, Anytown, ST 12345",3000,550000,2023-10-05,brick,2004,5,4,Yes,Yes,Yes,Yes,Yes,Yes
+"357 Dogwood Drive, Anytown, ST 12345",1950,365000,2023-11-12,frame,1996,3,2,No,Yes,No,Yes,Yes,Yes
+"468 Magnolia Lane, Anytown, ST 12345",2300,445000,2023-12-01,stucco,2002,4,3,No,Yes,No,Yes,Yes,Yes
