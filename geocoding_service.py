@@ -206,3 +206,4 @@ class GeocodingService:
         
         self.logger.info(f"Geocoding complete: {successful_geocodes} successful, {failed_geocodes} failed")
         return df
+
