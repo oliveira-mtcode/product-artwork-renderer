@@ -310,3 +310,4 @@ For support and questions:
 ---
 
 **Note**: This application is designed for professional use in insurance and real estate analysis. Always verify results with manual review and consider local market conditions when making insurance decisions.
+
