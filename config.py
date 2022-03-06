@@ -52,3 +52,4 @@ LOG_DIR = os.path.join(BASE_DIR, 'logs')
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 os.makedirs(LOG_DIR, exist_ok=True)
 
+
