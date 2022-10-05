@@ -409,3 +409,4 @@ class AdjustmentDialog:
         """Handle Cancel button click"""
         self.dialog.destroy()
 
+
