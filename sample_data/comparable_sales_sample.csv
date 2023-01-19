@@ -9,3 +9,4 @@ address,sq_ft,sale_price,sale_date,construction_type,year_built,bedrooms,bathroo
 "159 Sycamore Street, Anytown, ST 12345",3000,550000,2023-10-05,brick,2004,5,4,Yes,Yes,Yes,Yes,Yes,Yes
 "357 Dogwood Drive, Anytown, ST 12345",1950,365000,2023-11-12,frame,1996,3,2,No,Yes,No,Yes,Yes,Yes
 "468 Magnolia Lane, Anytown, ST 12345",2300,445000,2023-12-01,stucco,2002,4,3,No,Yes,No,Yes,Yes,Yes
+
