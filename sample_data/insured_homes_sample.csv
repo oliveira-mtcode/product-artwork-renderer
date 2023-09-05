@@ -4,3 +4,4 @@ address,sq_ft,construction_type,insured_value,year_built,bedrooms,bathrooms,pool
 "789 Pine Road, Anytown, ST 12345",3200,stucco,580000,2005,5,4,Yes,Yes,Yes,Yes,Yes,Yes
 "321 Elm Street, Anytown, ST 12345",1500,frame,280000,1990,3,2,No,No,No,No,No,No
 "654 Maple Drive, Anytown, ST 12345",2200,brick,420000,2000,4,3,No,Yes,No,Yes,Yes,Yes
+
