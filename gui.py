@@ -408,3 +408,4 @@ class AdjustmentDialog:
     def cancel_clicked(self):
         """Handle Cancel button click"""
         self.dialog.destroy()
+
